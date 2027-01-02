@@ -1,0 +1,251 @@
+{
+  "places": [
+    {
+      "id": "all",
+      "name": "Highlights reel",
+      "area": "Japan",
+      "blurb": "A 26-second loop of six places most first trips include.",
+      "src": "jms-hero.mp4",
+      "poster": "poster.jpg",
+      "region": "Highlights"
+    },
+    {
+      "id": "fuji",
+      "name": "Mt. Fuji",
+      "area": "Yamanashi / Shizuoka",
+      "blurb": "Best seen on clear winter mornings from the Fuji Five Lakes.",
+      "src": "places/fuji.mp4",
+      "poster": "places/fuji.jpg",
+      "region": "Chubu",
+      "credit": {
+        "file": "File:Mount Fuji at sunset, March 2025.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "shibuya",
+      "name": "Shibuya Crossing",
+      "area": "Tokyo",
+      "blurb": "The scramble crossing outside Shibuya Station, busiest after dark.",
+      "src": "places/shibuya.mp4",
+      "poster": "places/shibuya.jpg",
+      "region": "Tokyo",
+      "credit": {
+        "file": "File:Shibuya scramble av night from Stream.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Shibuya_scramble_av_night_from_Stream.jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "inari",
+      "name": "Fushimi Inari",
+      "area": "Kyoto",
+      "blurb": "Thousands of red torii gates up Mt. Inari. Go early to beat the crowds.",
+      "src": "places/inari.mp4",
+      "poster": "places/inari.jpg",
+      "guide": "how-to-behave-at-a-japanese-shrine",
+      "region": "Kyoto",
+      "credit": {
+        "file": "File:20181110 Fushimi Inari Torii 12.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:20181110_Fushimi_Inari_Torii_12.jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "kinkakuji",
+      "name": "Kinkaku-ji",
+      "area": "Kyoto",
+      "blurb": "The Golden Pavilion, framed by pines and its mirror pond.",
+      "src": "places/kinkakuji.mp4",
+      "poster": "places/kinkakuji.jpg",
+      "guide": "how-to-behave-at-a-japanese-shrine",
+      "region": "Kyoto",
+      "credit": {
+        "file": "File:The Kinkaku-ji Temple in Kyoto, Japan (53649608744).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Kinkaku-ji_Temple_in_Kyoto,_Japan_(53649608744).jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "miyajima",
+      "name": "Miyajima",
+      "area": "Hiroshima",
+      "blurb": "The floating torii of Itsukushima Shrine, a short ferry ride from Hiroshima.",
+      "src": "places/miyajima.mp4",
+      "poster": "places/miyajima.jpg",
+      "region": "Chugoku",
+      "credit": {
+        "file": "File:20181111 Itsukushima Shrine torii-2.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:20181111_Itsukushima_Shrine_torii-2.jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "tokyotower",
+      "name": "Tokyo Tower",
+      "area": "Tokyo",
+      "blurb": "Lit up every night; the view from Roppongi or Shiba Park is free.",
+      "src": "places/tokyotower.mp4",
+      "poster": "places/tokyotower.jpg",
+      "region": "Tokyo",
+      "credit": {
+        "file": "File:Illuminated buildings and Tokyo Tower at night - Cityscape in Minato-ku, Tokyo (2017-03 by Walkerssk @Pixabay 2138168).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Illuminated_buildings_and_Tokyo_Tower_at_night_-_Cityscape_in_Minato-ku,_Tokyo_(2017-03_by_Walkerssk_@Pixabay_2138168).jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "sensoji",
+      "name": "Senso-ji",
+      "area": "Asakusa, Tokyo",
+      "region": "Tokyo",
+      "blurb": "Tokyo's oldest temple, reached through the Kaminarimon gate and the Nakamise shopping street.",
+      "guide": "how-to-behave-at-a-japanese-shrine",
+      "src": "places/sensoji.mp4",
+      "poster": "places/sensoji.jpg",
+      "credit": {
+        "file": "File:Kaminarimon 2020-04-19.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Kaminarimon_2020-04-19.jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "kiyomizudera",
+      "name": "Kiyomizu-dera",
+      "area": "Kyoto",
+      "region": "Kyoto",
+      "blurb": "A hillside temple with a wooden stage looking out over the trees and the city.",
+      "guide": "how-to-behave-at-a-japanese-shrine",
+      "src": "places/kiyomizudera.mp4",
+      "poster": "places/kiyomizudera.jpg",
+      "credit": {
+        "file": "File:Kiyomizu-dera Temple.Kyoto. Japan (50361443956).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera_Temple.Kyoto._Japan_(50361443956).jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "arashiyama",
+      "name": "Arashiyama Bamboo Grove",
+      "area": "Kyoto",
+      "region": "Kyoto",
+      "blurb": "A path through tall bamboo on Kyoto's western edge. Quietest just after sunrise.",
+      "src": "places/arashiyama.mp4",
+      "poster": "places/arashiyama.jpg",
+      "credit": {
+        "file": "File:Japan The Bamboo Forest (13914447656).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Japan_The_Bamboo_Forest_(13914447656).jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "osakacastle",
+      "name": "Osaka Castle",
+      "area": "Osaka",
+      "region": "Kansai",
+      "blurb": "A white-and-green castle keep surrounded by stone walls, moats and a large park.",
+      "src": "places/osakacastle.mp4",
+      "poster": "places/osakacastle.jpg",
+      "credit": {
+        "file": "File:Osaka castle 7.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Osaka_castle_7.jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "todaiji",
+      "name": "Todai-ji",
+      "area": "Nara",
+      "region": "Kansai",
+      "blurb": "A huge wooden hall housing a giant bronze Buddha, a short walk from Nara Park.",
+      "guide": "how-to-behave-at-a-japanese-shrine",
+      "src": "places/todaiji.mp4",
+      "poster": "places/todaiji.jpg",
+      "credit": {
+        "file": "File:Nara - Nara7613.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Nara_-_Nara7613.jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "himeji",
+      "name": "Himeji Castle",
+      "area": "Hyogo",
+      "region": "Kansai",
+      "blurb": "Japan's best-known original castle, an easy day trip by shinkansen from Osaka or Kyoto.",
+      "src": "places/himeji.mp4",
+      "poster": "places/himeji.jpg",
+      "credit": {
+        "file": "File:Himeji Castle The Keep Towers.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Himeji_Castle_The_Keep_Towers.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "shirakawago",
+      "name": "Shirakawa-go",
+      "area": "Gifu",
+      "region": "Chubu",
+      "blurb": "A mountain village of steep thatched-roof farmhouses, most striking under snow.",
+      "src": "places/shirakawago.mp4",
+      "poster": "places/shirakawago.jpg",
+      "credit": {
+        "file": "File:Shirakawa-go - Shirakawa161.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Shirakawa-go_-_Shirakawa161.jpg",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "chureito",
+      "name": "Chureito Pagoda",
+      "area": "Fujiyoshida, Yamanashi",
+      "region": "Chubu",
+      "blurb": "A five-story pagoda framing Mt. Fuji, up a long staircase above the town.",
+      "src": "places/chureito.mp4",
+      "poster": "places/chureito.jpg",
+      "credit": {
+        "file": "File:12-Chureito-pagoda-and-Mount-Fuji-Japan (29677439878).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:12-Chureito-pagoda-and-Mount-Fuji-Japan_(29677439878).jpg",
+        "license": "CC0"
+      }
+    }
+  ],
+  "shorts": [
+    {
+      "title": "eSIM on a locked or older phone",
+      "src": "../videos/japan-esim-on-a-locked-or-older-phone-what-to-check-first.mp4",
+      "poster": "../videos/japan-esim-on-a-locked-or-older-phone-what-to-check-first.jpg",
+      "guide": "japan-esim-on-a-locked-or-older-phone"
+    },
+    {
+      "title": "Luggage forwarding",
+      "src": "../videos/japan-luggage-forwarding-explained-hotel-and-airport-steps.mp4",
+      "poster": "../videos/japan-luggage-forwarding-explained-hotel-and-airport-steps.jpg",
+      "guide": "japan-luggage-forwarding-explained"
+    },
+    {
+      "title": "Vending machines",
+      "src": "../videos/japan-vending-machines-what-they-sell-and-how-to-pay.mp4",
+      "poster": "../videos/japan-vending-machines-what-they-sell-and-how-to-pay.jpg",
+      "guide": "japan-vending-machines-what-they"
+    },
+    {
+      "title": "Packing list by season",
+      "src": "../videos/the-japan-packing-list-that-actually-works-season-by-season.mp4",
+      "poster": "../videos/the-japan-packing-list-that-actually-works-season-by-season.jpg",
+      "guide": "the-japan-packing-list-that-actually"
+    }
+  ],
+  "feeling": [
+    {
+      "id": "tokyo",
+      "title": "Tokyo",
+      "area": "Tokyo",
+      "caption": "what tokyo must feel like…",
+      "src": "feeling/tokyo.mp4",
+      "poster": "feeling/tokyo.jpg",
+      "ai": true
+    }
+  ]
+}
